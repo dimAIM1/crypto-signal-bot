@@ -1,0 +1,7 @@
+config.json
+state.json
+bot.log
+creds.json
+shots/
+__pycache__/
+.venv/

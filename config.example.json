@@ -1,0 +1,11 @@
+{
+  "account_size": 200000,
+  "strategies": {
+    "ETH": {"strat": "IMP", "risk_pct": 0.4},
+    "SOL": {"strat": "ATR", "risk_pct": 0.35},
+    "BTC": {"strat": "AUR", "risk_pct": 0.35}
+  },
+  "notify_stop_step_r": 0.5,
+  "telegram_bot_token": "PASTE-YOUR-BOT-TOKEN-HERE",
+  "telegram_chat_id": "PASTE-YOUR-CHAT-ID-HERE"
+}

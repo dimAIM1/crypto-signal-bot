@@ -1,0 +1,15 @@
+[Unit]
+Description=Impulse Odyssey signal bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=bot
+WorkingDirectory=/opt/signal-bot
+ExecStart=/opt/signal-bot/venv/bin/python /opt/signal-bot/bot.py
+Restart=always
+RestartSec=30
+Environment=PYTHONIOENCODING=utf-8
+
+[Install]
+WantedBy=multi-user.target
